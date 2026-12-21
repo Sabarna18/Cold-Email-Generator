@@ -1,6 +1,7 @@
 # --- Environment files ---
 .env
 .env.*
+!.env.example
 app/.env
 
 # --- Python cache and build files ---
